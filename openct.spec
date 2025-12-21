@@ -11,6 +11,11 @@ Group:		System/Servers
 Url:		https://www.opensc.org
 Source0:	http://www.opensc-project.org/files/openct/%{name}-%{version}.tar.gz
 Patch0:		initscript-lsb.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	flex
 BuildRequires:	libltdl-devel
 BuildRequires:	pkgconfig(libusb)
